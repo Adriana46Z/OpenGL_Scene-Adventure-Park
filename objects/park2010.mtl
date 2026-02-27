@@ -1,0 +1,1042 @@
+# Blender 4.5.4 LTS MTL File: 'Untitled.blend'
+# www.blender.org
+
+newmtl 1
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 1
+map_Kd gptrashcan.png
+
+newmtl 1.001
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 1
+map_Kd gptrashcan.png
+
+newmtl 3
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 1
+map_Kd brown_concrete.png
+
+newmtl 3.001
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 1
+map_Kd brown_concrete.png
+
+newmtl Bench
+Ns 200.000000
+Ka 1.000000 1.000000 1.000000
+Ks 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+map_Kd Bench_Base_Color_4K.png
+
+newmtl Bench.001
+Ns 200.000000
+Ka 1.000000 1.000000 1.000000
+Ks 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+map_Kd Bench_Base_Color_4K.png
+
+newmtl Bench.006
+Ns 200.000000
+Ka 1.000000 1.000000 1.000000
+Ks 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+map_Kd Bench_Base_Color_4K.png
+
+newmtl Bench.007
+Ns 200.000000
+Ka 1.000000 1.000000 1.000000
+Ks 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+map_Kd Bench_Base_Color_4K.png
+
+newmtl Bench.008
+Ns 200.000000
+Ka 1.000000 1.000000 1.000000
+Ks 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+map_Kd Bench_Base_Color_4K.png
+
+newmtl Bench.009
+Ns 200.000000
+Ka 1.000000 1.000000 1.000000
+Ks 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+map_Kd Bench_Base_Color_4K.png
+
+newmtl MA_LargeParts
+Ns 200.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd MA_LargeParts_albedo.jpg
+
+newmtl MA_LargeParts.001
+Ns 200.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd MA_LargeParts_albedo.jpg
+
+newmtl MA_SmallParts
+Ns 200.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.500000 0.500000 0.500000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl MA_SmallParts.001
+Ns 200.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.500000 0.500000 0.500000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl M_Street_Light_Emission
+Ns 200.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd M_Street_Light_Emission_BaseColor.png
+
+newmtl M_Street_Light_Pole
+Ns 200.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd M_Street_Light_Pole_BaseColor.png
+
+newmtl Material.001
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+map_Kd ground_utrecht_basecolor.png
+
+newmtl Material.002
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Diffuse.png
+map_Ns rougness.png
+map_refl Emit.png
+map_Bump -bm 1.000000 normal.png
+
+newmtl Material.005
+Ns 360.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Sign.png
+
+newmtl Material.011
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Diffuse.png
+map_Ns rougness.png
+map_refl Emit.png
+map_Bump -bm 1.000000 normal.png
+
+newmtl Material.014
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Diffuse.png
+map_Ns rougness.png
+map_refl Emit.png
+map_Bump -bm 1.000000 normal.png
+
+newmtl Material.015
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Diffuse.png
+map_Ns rougness.png
+map_refl Emit.png
+map_Bump -bm 1.000000 normal.png
+
+newmtl Material.016
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Diffuse.png
+map_Ns rougness.png
+map_refl Emit.png
+map_Bump -bm 1.000000 normal.png
+
+newmtl Material_#0
+Ns 20.000006
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 1
+map_Kd Vegetation.png
+map_d Vegetation.png
+
+newmtl Material_#0.001
+Ns 20.000006
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 1
+map_Kd C:/Users/Iuliana/Downloads/palm-tree-02-lowpoly/source/Palm Tree/Palm Tree/Textures/Vegetation.png
+map_d C:/Users/Iuliana/Downloads/palm-tree-02-lowpoly/source/Palm Tree/Palm Tree/Textures/Vegetation.png
+
+newmtl Material_#0.002
+Ns 20.000006
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 1
+map_Kd C:/Users/Iuliana/Downloads/palm-tree-02-lowpoly/source/Palm Tree/Palm Tree/Textures/Vegetation.png
+map_d C:/Users/Iuliana/Downloads/palm-tree-02-lowpoly/source/Palm Tree/Palm Tree/Textures/Vegetation.png
+
+newmtl Material_#0.003
+Ns 20.000006
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 1
+map_Kd C:/Users/Iuliana/Downloads/palm-tree-02-lowpoly/source/Palm Tree/Palm Tree/Textures/Vegetation.png
+map_d C:/Users/Iuliana/Downloads/palm-tree-02-lowpoly/source/Palm Tree/Palm Tree/Textures/Vegetation.png
+
+newmtl Material_#0.004
+Ns 20.000006
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 1
+map_Kd C:/Users/Iuliana/Downloads/palm-tree-02-lowpoly/source/Palm Tree/Palm Tree/Textures/Vegetation.png
+map_d C:/Users/Iuliana/Downloads/palm-tree-02-lowpoly/source/Palm Tree/Palm Tree/Textures/Vegetation.png
+
+newmtl Material_#0.005
+Ns 20.000006
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 1
+map_Kd C:/Users/Iuliana/Downloads/palm-tree-02-lowpoly/source/Palm Tree/Palm Tree/Textures/Vegetation.png
+map_d C:/Users/Iuliana/Downloads/palm-tree-02-lowpoly/source/Palm Tree/Palm Tree/Textures/Vegetation.png
+
+newmtl Material_#0.007
+Ns 20.000006
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 1
+map_Kd C:/Users/Iuliana/Downloads/palm-tree-02-lowpoly/source/Palm Tree/Palm Tree/Textures/Vegetation.png
+map_d C:/Users/Iuliana/Downloads/palm-tree-02-lowpoly/source/Palm Tree/Palm Tree/Textures/Vegetation.png
+
+newmtl Material_#0.008
+Ns 20.000006
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 1
+map_Kd C:/Users/Iuliana/Downloads/palm-tree-02-lowpoly/source/Palm Tree/Palm Tree/Textures/Vegetation.png
+map_d C:/Users/Iuliana/Downloads/palm-tree-02-lowpoly/source/Palm Tree/Palm Tree/Textures/Vegetation.png
+
+newmtl Material_#0.009
+Ns 20.000006
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 1
+map_Kd C:/Users/Iuliana/Downloads/palm-tree-02-lowpoly/source/Palm Tree/Palm Tree/Textures/Vegetation.png
+map_d C:/Users/Iuliana/Downloads/palm-tree-02-lowpoly/source/Palm Tree/Palm Tree/Textures/Vegetation.png
+
+newmtl Material_#0.010
+Ns 20.000006
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 1
+map_Kd C:/Users/Iuliana/Downloads/palm-tree-02-lowpoly/source/Palm Tree/Palm Tree/Textures/Vegetation.png
+map_d C:/Users/Iuliana/Downloads/palm-tree-02-lowpoly/source/Palm Tree/Palm Tree/Textures/Vegetation.png
+
+newmtl Material_#0.011
+Ns 20.000006
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 1
+map_Kd C:/Users/Iuliana/Downloads/palm-tree-02-lowpoly/source/Palm Tree/Palm Tree/Textures/Vegetation.png
+map_d C:/Users/Iuliana/Downloads/palm-tree-02-lowpoly/source/Palm Tree/Palm Tree/Textures/Vegetation.png
+
+newmtl Material_#0.012
+Ns 20.000006
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 1
+map_Kd C:/Users/Iuliana/Downloads/palm-tree-02-lowpoly/source/Palm Tree/Palm Tree/Textures/Vegetation.png
+map_d C:/Users/Iuliana/Downloads/palm-tree-02-lowpoly/source/Palm Tree/Palm Tree/Textures/Vegetation.png
+
+newmtl Material_#0.013
+Ns 20.000006
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 1
+map_Kd C:/Users/Iuliana/Downloads/palm-tree-02-lowpoly/source/Palm Tree/Palm Tree/Textures/Vegetation.png
+map_d C:/Users/Iuliana/Downloads/palm-tree-02-lowpoly/source/Palm Tree/Palm Tree/Textures/Vegetation.png
+
+newmtl Trash
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 0.200000
+illum 9
+map_Kd trash-sign.jpg
+
+newmtl White
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.800000 0.800000 0.800000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 0.200000
+illum 9
+
+newmtl coaster
+Ns 1000.000000
+Ka 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+map_Kd C:/coaster diffuse.tga
+map_Ks C:/coaster specular.tga
+
+newmtl coaster.001
+Ns 1000.000000
+Ka 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+map_Kd C:/coaster diffuse.tga
+map_Ks C:/coaster specular.tga
+
+newmtl coaster.004
+Ns 1000.000000
+Ka 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+map_Kd C:/coaster diffuse.tga
+map_Ks C:/coaster specular.tga
+
+newmtl coaster.005
+Ns 1000.000000
+Ka 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+map_Kd C:/coaster diffuse.tga
+map_Ks C:/coaster specular.tga
+
+newmtl islandMaterial
+Ns 20.000006
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 1
+map_Kd ColorScheme_Texture.png
+
+newmtl islandMaterial.001
+Ns 20.000006
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 1
+map_Kd ColorScheme_Texture.png
+
+newmtl islandMaterial.002
+Ns 20.000006
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 1
+map_Kd ColorScheme_Texture.png
+
+newmtl islandMaterial.003
+Ns 20.000006
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 1
+map_Kd ColorScheme_Texture.png
+
+newmtl islandMaterial.004
+Ns 20.000006
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 1
+map_Kd ColorScheme_Texture.png
+
+newmtl islandMaterial.005
+Ns 20.000006
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 1
+map_Kd ColorScheme_Texture.png
+
+newmtl islandMaterial.006
+Ns 20.000006
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 1
+map_Kd ColorScheme_Texture.png
+
+newmtl islandMaterial.007
+Ns 20.000006
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 1
+map_Kd ColorScheme_Texture.png
+
+newmtl lambert1
+Ns 200.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd PopcornMachine_PMachine_BaseColor.png
+
+newmtl lambert1.001
+Ns 200.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd PopcornMachine_PMachine_BaseColor.png
+
+newmtl lambert2
+Ns 200.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.500000 0.500000 0.500000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 0.129870
+illum 9
+
+newmtl lambert2.001
+Ns 200.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.500000 0.500000 0.500000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 0.129870
+illum 9
+
+newmtl lambert3
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd bridge_albedo.png
+
+newmtl lambert3.001
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd bridge_albedo.png
+
+newmtl lambert3.002
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd bridge_albedo.png
+
+newmtl lambert3.003
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd bridge_albedo.png
+
+newmtl lambert3.004
+Ns 200.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.500000 0.500000 0.500000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl lambert3.005
+Ns 200.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.500000 0.500000 0.500000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl phong1
+Ns 200.000000
+Ka 0.500000 0.500000 0.500000
+Ks 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+map_Kd ticket_gate.png
+
+newmtl phong1.001
+Ns 200.000000
+Ka 0.500000 0.500000 0.500000
+Ks 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+map_Kd ticket_gate.png
+
+newmtl skydome
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd skydome2.png
+
+newmtl stylized_bush.019
+Ns 167.580139
+Ka 1.000000 1.000000 1.000000
+Ks 0.206949 0.206949 0.206949
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd 9.png
+
+newmtl stylized_bush.020
+Ns 167.580139
+Ka 1.000000 1.000000 1.000000
+Ks 0.206949 0.206949 0.206949
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd 9.png
+
+newmtl stylized_bush.021
+Ns 167.580139
+Ka 1.000000 1.000000 1.000000
+Ks 0.206949 0.206949 0.206949
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd 9.png
+
+newmtl stylized_bush.022
+Ns 167.580139
+Ka 1.000000 1.000000 1.000000
+Ks 0.206949 0.206949 0.206949
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd 9.png
+
+newmtl stylized_bush.028
+Ns 167.580139
+Ka 1.000000 1.000000 1.000000
+Ks 0.206949 0.206949 0.206949
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd 9.png
+
+newmtl stylized_bush.029
+Ns 167.580139
+Ka 1.000000 1.000000 1.000000
+Ks 0.206949 0.206949 0.206949
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd 9.png
+
+newmtl stylized_bush.030
+Ns 167.580139
+Ka 1.000000 1.000000 1.000000
+Ks 0.206949 0.206949 0.206949
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd 9.png
+
+newmtl stylized_bush.031
+Ns 167.580139
+Ka 1.000000 1.000000 1.000000
+Ks 0.206949 0.206949 0.206949
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd 9.png
+
+newmtl stylized_bush.032
+Ns 167.580139
+Ka 1.000000 1.000000 1.000000
+Ks 0.206949 0.206949 0.206949
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd 9.png
+
+newmtl stylized_bush.033
+Ns 167.580139
+Ka 1.000000 1.000000 1.000000
+Ks 0.206949 0.206949 0.206949
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd 9.png
+
+newmtl stylized_bush.034
+Ns 167.580139
+Ka 1.000000 1.000000 1.000000
+Ks 0.206949 0.206949 0.206949
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd 9.png
+
+newmtl stylized_bush.035
+Ns 167.580139
+Ka 1.000000 1.000000 1.000000
+Ks 0.206949 0.206949 0.206949
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd 9.png
+
+newmtl stylized_bush.036
+Ns 167.580139
+Ka 1.000000 1.000000 1.000000
+Ks 0.206949 0.206949 0.206949
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd 9.png
+
+newmtl stylized_bush.037
+Ns 167.580139
+Ka 1.000000 1.000000 1.000000
+Ks 0.206949 0.206949 0.206949
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd 9.png
+
+newmtl stylized_bush.038
+Ns 167.580139
+Ka 1.000000 1.000000 1.000000
+Ks 0.206949 0.206949 0.206949
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd 9.png
+
+newmtl stylized_bush.039
+Ns 167.580139
+Ka 1.000000 1.000000 1.000000
+Ks 0.206949 0.206949 0.206949
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd 9.png
+
+newmtl stylized_bush.040
+Ns 167.580139
+Ka 1.000000 1.000000 1.000000
+Ks 0.206949 0.206949 0.206949
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd 9.png
+
+newmtl stylized_bush.041
+Ns 167.580139
+Ka 1.000000 1.000000 1.000000
+Ks 0.206949 0.206949 0.206949
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd 9.png
+
+newmtl stylized_bush.042
+Ns 167.580139
+Ka 1.000000 1.000000 1.000000
+Ks 0.206949 0.206949 0.206949
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd 9.png
+
+newmtl stylized_bush.043
+Ns 167.580139
+Ka 1.000000 1.000000 1.000000
+Ks 0.206949 0.206949 0.206949
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd 9.png
+
+newmtl stylized_bush.044
+Ns 167.580139
+Ka 1.000000 1.000000 1.000000
+Ks 0.206949 0.206949 0.206949
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd 9.png
+
+newmtl stylized_bush.045
+Ns 167.580139
+Ka 1.000000 1.000000 1.000000
+Ks 0.206949 0.206949 0.206949
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd 9.png
+
+newmtl stylized_bush.046
+Ns 167.580139
+Ka 1.000000 1.000000 1.000000
+Ks 0.206949 0.206949 0.206949
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd 9.png
+
+newmtl stylized_bush.047
+Ns 167.580139
+Ka 1.000000 1.000000 1.000000
+Ks 0.206949 0.206949 0.206949
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd 9.png
+
+newmtl stylized_bush.048
+Ns 167.580139
+Ka 1.000000 1.000000 1.000000
+Ks 0.206949 0.206949 0.206949
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd 9.png
+
+newmtl stylized_bush.050
+Ns 167.580139
+Ka 1.000000 1.000000 1.000000
+Ks 0.206949 0.206949 0.206949
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd 9.png
+
+newmtl stylized_bush.051
+Ns 167.580139
+Ka 1.000000 1.000000 1.000000
+Ks 0.206949 0.206949 0.206949
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd 9.png
+
+newmtl stylized_bush.052
+Ns 167.580139
+Ka 1.000000 1.000000 1.000000
+Ks 0.206949 0.206949 0.206949
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd 9.png
+
+newmtl stylized_bush.053
+Ns 167.580139
+Ka 1.000000 1.000000 1.000000
+Ks 0.206949 0.206949 0.206949
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd 9.png
+
+newmtl stylized_bush.054
+Ns 167.580139
+Ka 1.000000 1.000000 1.000000
+Ks 0.206949 0.206949 0.206949
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd 9.png
+
+newmtl stylized_bush.055
+Ns 167.580139
+Ka 1.000000 1.000000 1.000000
+Ks 0.206949 0.206949 0.206949
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd 9.png
+
+newmtl stylized_bush.056
+Ns 167.580139
+Ka 1.000000 1.000000 1.000000
+Ks 0.206949 0.206949 0.206949
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd 9.png
+
+newmtl stylized_bush.057
+Ns 167.580139
+Ka 1.000000 1.000000 1.000000
+Ks 0.206949 0.206949 0.206949
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd 9.png
+
+newmtl stylized_bush.058
+Ns 167.580139
+Ka 1.000000 1.000000 1.000000
+Ks 0.206949 0.206949 0.206949
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd 9.png
+
+newmtl stylized_bush.059
+Ns 167.580139
+Ka 1.000000 1.000000 1.000000
+Ks 0.206949 0.206949 0.206949
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd 9.png
+
+newmtl stylized_bush.060
+Ns 167.580139
+Ka 1.000000 1.000000 1.000000
+Ks 0.206949 0.206949 0.206949
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd 9.png
+
+newmtl stylized_bush.061
+Ns 167.580139
+Ka 1.000000 1.000000 1.000000
+Ks 0.206949 0.206949 0.206949
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd 9.png
+
+newmtl stylized_bush.062
+Ns 167.580139
+Ka 1.000000 1.000000 1.000000
+Ks 0.206949 0.206949 0.206949
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd 9.png
+
+newmtl stylized_bush.063
+Ns 167.580139
+Ka 1.000000 1.000000 1.000000
+Ks 0.206949 0.206949 0.206949
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd 9.png
+
+newmtl stylized_bush.064
+Ns 167.580139
+Ka 1.000000 1.000000 1.000000
+Ks 0.206949 0.206949 0.206949
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd 9.png

@@ -1,0 +1,21 @@
+﻿  main.cpp
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\minwindef.h(130,9): warning C4005: 'APIENTRY': macro redefinition
+  (compiling source file 'main.cpp')
+      D:\ANIII\PG\OpenGL_dev_libs\include\GLFW\glfw3.h(123,11):
+      see previous definition of 'APIENTRY'
+  
+D:\ANIII\PG\laborator10\lab10\main.cpp(401,17): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+D:\ANIII\PG\laborator10\lab10\main.cpp(402,17): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+D:\ANIII\PG\laborator10\lab10\main.cpp(407,19): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+D:\ANIII\PG\laborator10\lab10\main.cpp(408,19): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+D:\ANIII\PG\laborator10\lab10\main.cpp(410,13): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+D:\ANIII\PG\laborator10\lab10\main.cpp(411,13): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+D:\ANIII\PG\laborator10\lab10\main.cpp(850,23): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+LINK : warning LNK4098: defaultlib 'LIBCMT' conflicts with use of other libs; use /NODEFAULTLIB:library
+  Generating code
+  3 of 1855 functions ( 0.2%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    12 functions had inline decision re-evaluated but remain unchanged
+  Finished generating code
+glew32s.lib(glew.obj) : warning LNK4099: PDB 'vc120.pdb' was not found with 'glew32s.lib(glew.obj)' or at 'D:\ANIII\PG\laborator10\lab10\x64\Release\vc120.pdb'; linking object as if no debug info
+  lab10.vcxproj -> D:\ANIII\PG\laborator10\lab10\x64\Release\lab10.exe

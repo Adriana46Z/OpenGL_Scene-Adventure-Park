@@ -1,0 +1,24 @@
+# Blender 4.5.4 LTS MTL File: 'Untitled.blend'
+# www.blender.org
+
+newmtl material0
+Ns 200.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ni 1.500000
+d 1.000000
+illum 3
+map_Kd lavaA.jpg
+map_refl metal_lavaA.png
+map_Ke emission2_lavaA.png
+
+newmtl volcano.001
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd volcano_BaseColor.png
+map_Ns volcano_Roughness.png
+map_Ke volcano_Emission.png
+map_Bump -bm 0.600000 volcano_Normal.png
